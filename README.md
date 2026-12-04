@@ -2,6 +2,8 @@
 
 [简体中文](README_CN.md)
 
+**Technical stack** · SolidWorks, Python, PowerShell
+
 ## Project Overview
 
 SolidWorks assembly variants, actuator packaging, forward kinematics and engineering review records.
@@ -36,7 +38,7 @@ V5 Layout R3 Integration 02 records zero interference over 45 poses and 39 path 
 
 ## Repository Structure
 
-This entry contains the English and Chinese technical summaries. The corresponding local evidence package holds the supporting files and replay artifacts where available.
+This public edition includes bilingual technical notes and a system diagram. The setup section describes the historical engineering environment and entry points.
 
 ## Installation and Usage
 
